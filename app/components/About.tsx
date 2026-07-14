@@ -11,7 +11,7 @@ export default function About() {
 
   return (
     <section id="about" className="px-6 py-24" ref={ref}>
-      <div className="mx-auto max-w-5xl">
+      <div className="mx-auto max-w-5xl text-center">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
@@ -20,7 +20,7 @@ export default function About() {
           <h2 className="mb-8 text-sm font-medium tracking-widest text-accent uppercase">
             About
           </h2>
-          <p className="max-w-2xl text-lg leading-relaxed text-text-muted">
+          <p className="mx-auto max-w-2xl text-lg leading-relaxed text-justify text-text-muted">
             {profile.about}
           </p>
         </motion.div>

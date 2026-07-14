@@ -1,63 +1,79 @@
 export const profile = {
-  name: "Antonio Isas",
-  role: "Software Developer",
+  name: "Antonio Isás Meza",
+  role: "Full Stack Developer",
   tagline: "Building clean, performant software that makes a difference.",
   about:
-    "I'm a software developer passionate about creating elegant solutions to complex problems. I enjoy working across the full stack, from crafting intuitive user interfaces to designing robust backend systems. Always learning, always building.",
-  email: "your.email@example.com",
+    "I'm a full stack developer passionate about finding solutions to complex problems. I focus on backend development, building robust microservices, containerized cloud deployments across AWS and GCP, and engineering large-scale data pipelines. Recently expanded my expertise into Applied AI, Deep Learning, and Generative AI applications to build smarter backend solutions.",
+  email: "antonioisas87@gmail.com",
   github: "https://github.com/AntonioIsas",
-  linkedin: "https://linkedin.com/in/your-profile",
+  linkedin: "https://linkedin.com/in/antonio-isas",
 };
 
 export const experience = [
   {
-    company: "Company Name",
-    role: "Software Developer",
-    period: "2023 — Present",
+    company: "PEOPLE THRUST",
+    role: "Python Developer",
+    period: "Aug 2019 — Nov 2025",
     description:
-      "Developed and maintained web applications serving thousands of users. Collaborated with cross-functional teams to deliver features on time.",
+      "Managed full-stack development and support for USA-based clients. Architected high-performance Python microservices utilizing Kafka queues for real-time processing, and engineered scalable containerized solutions using Docker and Kubernetes (kubectl) across AWS and GCP. Built automated GCP ETL pipelines and modernized aging legacy codebases combining TurboGears and Django.",
   },
   {
-    company: "Previous Company",
-    role: "Junior Developer",
-    period: "2021 — 2023",
+    company: "PSL GROUP",
+    role: "Python Developer",
+    period: "Mar 2018 — Aug 2019",
     description:
-      "Built RESTful APIs and contributed to frontend development. Improved application performance by 30% through code optimization.",
+      "Developed robust Python web scraping and automated data harvesting systems using Requests, Selenium, and BeautifulSoup. Implemented sophisticated anti-bot avoidance techniques (proxy rotation, header spoofing) to securely scrape gated sources. Engineered data transformation pipelines using Pandas and deployed serverless architectures via AWS Lambda.",
   },
+  {
+    company: "PSL GROUP",
+    role: "Survey Programmer",
+    period: "Dec 2014 — Mar 2018",
+    description:
+      "Spearheaded the deployment and management of offshore survey projects with 100% platform uptime using Confirmit. Custom-programmed frontend survey experiences with jQuery and JavaScript, reverse-engineered legacy survey logic to eliminate runtime errors, and built automated internal tools to improve team operational efficiency.",
+  },
+  {
+    company: "Tata Consultancy Services",
+    role: "NOC Technician",
+    period: "Sep 2014 — Dec 2014",
+    description:
+      "Managed enterprise network operations for a major US retailer with 8,000+ locations across the US and Puerto Rico. Diagnosed and resolved Level 1/2 networking incidents, configured routers and switches via SSH/Telnet, monitored infrastructure using EMC Smarts, and coordinated circuit restorations and hardware replacements through the Remedy ticketing platform."
+  }
 ];
 
 export const projects = [
   {
-    title: "Project One",
+    title: "Traffic Sign Classifier",
     description:
-      "A web application that solves a real-world problem. Built with modern technologies and clean architecture.",
-    tech: ["Next.js", "TypeScript", "Tailwind CSS"],
-    github: "https://github.com/AntonioIsas/project-one",
-    demo: "https://project-one.vercel.app",
-  },
-  {
-    title: "Project Two",
-    description:
-      "An open-source tool that helps developers automate repetitive tasks. Features a clean CLI interface.",
-    tech: ["Node.js", "TypeScript", "PostgreSQL"],
-    github: "https://github.com/AntonioIsas/project-two",
+      "Designed, trained, and optimized a deep neural network tailored to accurately identify and classify multi-class traffic signs from image datasets.",
+    tech: ["Python", "TensorFlow", "Keras", "Computer Vision"],
+    github: "https://github.com/AntonioIsas/CarND-Traffic-Sign-Classifier-Project",
     demo: null,
   },
   {
-    title: "Project Three",
+    title: "Behavioral Cloning System",
     description:
-      "A full-stack e-commerce platform with user authentication, payment processing, and admin dashboard.",
-    tech: ["React", "Node.js", "MongoDB"],
-    github: "https://github.com/AntonioIsas/project-three",
-    demo: "https://project-three.vercel.app",
+      "Developed and trained an end-to-end deep learning neural network capable of autonomously steering a vehicle around tracks within a simulation environment.",
+    tech: ["Python", "Deep Learning", "TensorFlow", "Simulation Platforms"],
+    github: "https://github.com/AntonioIsas/CarND-Behavioral-Cloning-P3",
+    demo: null,
+  },
+  {
+    title: "Advanced Lane Lines Detector",
+    description:
+      "Programmed a computer vision pipeline utilizing advanced image processing techniques to dynamically detect, highlight, and map lane line curvature across video streams.",
+    tech: ["Python", "OpenCV", "Computer Vision", "Video Processing"],
+    github: "https://github.com/AntonioIsas/CarND-Advanced-Lane-Lines",
+    demo: null,
   },
 ];
 
 export const skills = {
-  Languages: ["TypeScript", "JavaScript", "Python", "SQL"],
-  Frontend: ["React", "Next.js", "Tailwind CSS", "HTML/CSS"],
-  Backend: ["Node.js", "Express", "REST APIs", "GraphQL"],
-  Tools: ["Git", "Docker", "PostgreSQL", "Linux"],
+  Languages: ["Python", "JavaScript", "SQL", "HTML", "CSS"],
+  Frontend: ["React", "Next.js", "Tailwind CSS", "HTML/CSS", "jQuery"],
+  Backend: ["Flask", "Django", "TurboGears", "Node.js", "Express", "REST APIs", "GraphQL"],
+  Tools: ["Git", "PostgreSQL", "Linux", "Pytest", "Jira", "Redmine", "Swagger"],
+  "Cloud & DevOps": ["AWS/GCP", "Kubernetes", "Docker", "kubectl"],
+  "Data & AI": ["Kafka", "Pandas", "TensorFlow", "Keras", "OpenCV", "Deep Learning", "Generative AI"],
 };
 
 export const navLinks = [
