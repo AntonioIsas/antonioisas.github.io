@@ -14,7 +14,7 @@ export default function Experience() {
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.6 }}
+          transition={{ duration: 0.9 }}
         >
           <h2 className="mb-12 text-sm font-medium tracking-widest text-accent uppercase">
             Experience
@@ -26,7 +26,7 @@ export default function Experience() {
                 key={i}
                 initial={{ opacity: 0, y: 20 }}
                 animate={inView ? { opacity: 1, y: 0 } : {}}
-                transition={{ duration: 0.5, delay: i * 0.15 }}
+                transition={{ duration: 0.8, delay: i * 0.15 }}
                 className="group relative border-l-2 border-border pl-8 transition-colors hover:border-accent"
               >
                 <div className="absolute -left-[5px] top-1 h-2 w-2 rounded-full bg-border transition-colors group-hover:bg-accent" />

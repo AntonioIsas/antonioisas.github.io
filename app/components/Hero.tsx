@@ -10,7 +10,7 @@ export default function Hero() {
       <motion.div
         initial={{ opacity: 0, y: 30 }}
         animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6 }}
+        transition={{ duration: 0.9 }}
         className="max-w-2xl"
       >
         <p className="mb-4 text-sm font-medium tracking-widest text-accent uppercase">

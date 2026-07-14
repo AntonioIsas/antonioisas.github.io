@@ -15,7 +15,7 @@ export default function Contact() {
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.6 }}
+          transition={{ duration: 0.9 }}
           className="text-center"
         >
           <h2 className="mb-4 text-sm font-medium tracking-widest text-accent uppercase">

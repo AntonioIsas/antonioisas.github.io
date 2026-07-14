@@ -14,7 +14,7 @@ export default function Skills() {
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.6 }}
+          transition={{ duration: 0.9 }}
         >
           <h2 className="mb-12 text-sm font-medium tracking-widest text-accent uppercase">
             Skills
@@ -26,7 +26,7 @@ export default function Skills() {
                 key={category}
                 initial={{ opacity: 0, y: 20 }}
                 animate={inView ? { opacity: 1, y: 0 } : {}}
-                transition={{ duration: 0.5, delay: i * 0.1 }}
+                transition={{ duration: 0.8, delay: i * 0.1 }}
               >
                 <h3 className="mb-4 text-sm font-semibold text-text-muted">
                   {category}

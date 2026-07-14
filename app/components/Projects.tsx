@@ -25,8 +25,8 @@ export default function Projects() {
             {projects.map((project, i) => (
               <motion.div
                 key={i}
-                initial={{ opacity: 0, y: 20 }}
-                animate={inView ? { opacity: 1, y: 0 } : {}}
+                initial={{ opacity: 0 }}
+                animate={inView ? { opacity: 1 } : {}}
                 transition={{ duration: 0.5, delay: i * 0.1 }}
                 className="group rounded-xl border border-border bg-bg-card p-6 transition-all hover:border-accent/50 hover:bg-bg-hover"
               >
