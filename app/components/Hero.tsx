@@ -8,8 +8,8 @@ export default function Hero() {
   return (
     <section className="flex min-h-screen flex-col items-center justify-center px-6 text-center">
       <motion.div
-        initial={{ opacity: 0, y: 30 }}
-        animate={{ opacity: 1, y: 0 }}
+        initial={{ y: 30 }}
+        animate={{ y: 0 }}
         transition={{ duration: 0.9 }}
         className="max-w-2xl"
       >

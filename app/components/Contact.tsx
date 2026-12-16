@@ -26,7 +26,7 @@ export default function Contact() {
             interesting conversations.
           </p>
 
-          <div className="flex items-center justify-center gap-6">
+          <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6">
             <a
               href={`mailto:${profile.email}`}
               className="flex items-center gap-2 rounded-lg border border-border px-5 py-3 text-sm text-text-muted transition-all hover:border-accent hover:text-text"

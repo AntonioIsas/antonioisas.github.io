@@ -20,9 +20,11 @@ export default function About() {
           <h2 className="mb-8 text-sm font-medium tracking-widest text-accent uppercase">
             About
           </h2>
-          <p className="mx-auto max-w-2xl text-lg leading-relaxed text-justify text-text-muted">
-            {profile.about}
-          </p>
+          <div className="mx-auto max-w-2xl space-y-6 text-left text-lg leading-relaxed text-text-muted">
+            {profile.about.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
+          </div>
         </motion.div>
       </div>
     </section>
