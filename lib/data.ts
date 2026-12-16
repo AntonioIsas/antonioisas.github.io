@@ -16,14 +16,18 @@ export const profile = {
   linkedin: "https://linkedin.com/in/antonio-isas",
 };
 
-type Job = {
-  company: string;
+export type Role = {
   role: string;
   period: string;
   note?: string;
   bullets: string[];
   stack?: string[];
 };
+
+// A job with several roles at one company lists them newest first.
+type Job =
+  | ({ company: string } & Role)
+  | { company: string; period: string; roles: Role[] };
 
 export const experience: Job[] = [
   {
@@ -53,20 +57,25 @@ export const experience: Job[] = [
   },
   {
     company: "PSL Group",
-    role: "Python Developer",
-    period: "Mar 2018 — Aug 2019",
-    bullets: [
-      "Built data-collection and transformation pipelines with Requests, Selenium, BeautifulSoup and Pandas, deployed as AWS Lambda functions.",
-      "Kept the pipelines reliable as source sites changed.",
-    ],
-  },
-  {
-    company: "PSL Group",
-    role: "Survey Programmer",
-    period: "Dec 2014 — Mar 2018",
-    bullets: [
-      "Primary technical contact for clients on live projects; promoted to the Python developer role.",
-      "Customized survey interfaces and logic with JavaScript, jQuery and CSS.",
+    period: "Dec 2014 — Aug 2019",
+    roles: [
+      {
+        role: "Python Developer",
+        period: "Mar 2018 — Aug 2019",
+        note: "Promoted from Survey Programmer.",
+        bullets: [
+          "Built data-collection and transformation pipelines with Requests, Selenium, BeautifulSoup and Pandas, deployed as AWS Lambda functions.",
+          "Kept the pipelines reliable as source sites changed.",
+        ],
+      },
+      {
+        role: "Survey Programmer",
+        period: "Dec 2014 — Mar 2018",
+        bullets: [
+          "Primary technical contact for clients on live projects.",
+          "Customized survey interfaces and logic with JavaScript, jQuery and CSS.",
+        ],
+      },
     ],
   },
 ];
