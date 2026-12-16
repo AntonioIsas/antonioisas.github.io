@@ -7,8 +7,10 @@ export const profile = {
   metaDescription:
     "Python backend engineer building event-driven data pipelines with Kafka, Kubernetes and AWS. Based in Querétaro, Mexico; open to remote roles.",
   siteUrl: "https://antonioim.com",
-  about:
-    "I'm a full stack developer passionate about finding solutions to complex problems. I focus on backend development, building robust microservices, containerized cloud deployments across AWS and GCP, and engineering large-scale data pipelines. Recently expanded my expertise into Applied AI, Deep Learning, and Generative AI applications to build smarter backend solutions.",
+  about: [
+    "I'm a backend engineer with 9 years of Python in production. I'm the primary backend engineer at a US health-data exchange company, where I own a clinical-document pipeline of about 20 microservices connected by Kafka, running on Kubernetes (EKS) with S3 and PostgreSQL. It has processed more than 4.4 million documents since September 2025. I work with HL7, C-CDA and FHIR data under HIPAA requirements.",
+    "Through People Thrust I also worked as a contractor for US clients, on legacy modernization (TurboGears, Django), GCP data pipelines and API integrations. In 2026 I completed MIT's Applied AI and Data Science program, and I'm interested in where reliable backend systems and applied AI meet.",
+  ],
   email: "antonioisas87@gmail.com",
   github: "https://github.com/AntonioIsas",
   linkedin: "https://linkedin.com/in/antonio-isas",
