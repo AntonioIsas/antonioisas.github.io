@@ -25,6 +25,12 @@ body {
   font-family: var(--font-sans);
 }
 
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
 ::selection {
   background-color: var(--color-accent);
   color: var(--color-bg);

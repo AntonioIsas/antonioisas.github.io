@@ -51,6 +51,7 @@ export default function ColorPicker() {
         onClick={() => setOpen(!open)}
         className="text-text-muted transition-colors hover:text-text"
         aria-label="Pick accent color"
+        aria-expanded={open}
       >
         <Palette size={18} />
       </button>

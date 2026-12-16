@@ -24,7 +24,7 @@ export default function Header() {
       }`}
     >
       <nav className="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
-        <a href="#" className="text-lg font-bold text-accent">
+        <a href="#top" className="text-lg font-bold text-accent">
           AIM
         </a>
 
@@ -47,6 +47,7 @@ export default function Header() {
             className="text-text-muted md:hidden"
             onClick={() => setMobileOpen(!mobileOpen)}
             aria-label="Toggle menu"
+            aria-expanded={mobileOpen}
           >
             {mobileOpen ? <X size={20} /> : <Menu size={20} />}
           </button>

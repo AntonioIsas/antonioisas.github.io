@@ -11,6 +11,7 @@ export const profile = {
     "I'm a backend engineer with 9 years of Python in production. I'm the primary backend engineer at a US health-data exchange company, where I own a clinical-document pipeline of about 20 microservices connected by Kafka, running on Kubernetes (EKS) with S3 and PostgreSQL. It has processed more than 4.4 million documents since September 2025. I work with HL7, C-CDA and FHIR data under HIPAA requirements.",
     "Through People Thrust I also worked as a contractor for US clients, on legacy modernization (TurboGears, Django), GCP data pipelines and API integrations. In 2026 I completed MIT's Applied AI and Data Science program, and I'm interested in where reliable backend systems and applied AI meet.",
   ],
+  location: "Based in Querétaro, Mexico (UTC−6) · open to remote",
   email: "antonioisas87@gmail.com",
   github: "https://github.com/AntonioIsas",
   linkedin: "https://linkedin.com/in/antonio-isas",
