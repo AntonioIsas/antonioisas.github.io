@@ -99,12 +99,12 @@ export const projects = [
 ];
 
 export const skills = {
-  Languages: ["Python", "JavaScript", "SQL", "HTML", "CSS"],
-  Frontend: ["React", "Next.js", "Tailwind CSS", "HTML/CSS", "jQuery"],
-  Backend: ["Flask", "Django", "TurboGears", "Node.js", "Express", "REST APIs", "GraphQL"],
-  Tools: ["Git", "PostgreSQL", "Linux", "Pytest", "Jira", "Redmine", "Swagger"],
-  "Cloud & DevOps": ["AWS/GCP", "Kubernetes", "Docker", "kubectl"],
-  "Data & AI": ["Kafka", "Pandas", "TensorFlow", "Keras", "OpenCV", "Deep Learning", "Generative AI"],
+  Backend: ["Python (asyncio)", "Flask", "Django", "REST APIs", "Pytest"],
+  "Data & Messaging": ["Kafka", "PostgreSQL", "Pandas", "ETL pipelines", "BigQuery"],
+  "Cloud & Ops": ["AWS (EKS, EC2, S3, ECR, Lambda, CloudWatch)", "GCP", "Docker", "Kubernetes"],
+  "Healthcare Data": ["HL7 (MLLP)", "FHIR", "C-CDA/CCD", "HIPAA"],
+  "AI/ML": ["TensorFlow/Keras", "Machine learning fundamentals", "Deep learning fundamentals"],
+  Languages: ["Spanish (native)", "English (professional)"],
 };
 
 export const navLinks = [
