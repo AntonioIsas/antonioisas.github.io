@@ -33,9 +33,22 @@ export default function Experience() {
                 <p className="mb-1 text-xs text-text-muted">{job.period}</p>
                 <h3 className="text-lg font-semibold">{job.role}</h3>
                 <p className="mb-3 text-sm text-accent">{job.company}</p>
-                <p className="text-sm leading-relaxed text-text-muted">
-                  {job.description}
-                </p>
+                {job.note && (
+                  <p className="mb-3 text-sm text-text-muted italic">
+                    {job.note}
+                  </p>
+                )}
+                <ul className="list-disc space-y-2 pl-4 text-sm leading-relaxed text-text-muted">
+                  {job.bullets.map((bullet) => (
+                    <li key={bullet}>{bullet}</li>
+                  ))}
+                </ul>
+                {job.stack && (
+                  <p className="mt-3 text-xs leading-relaxed text-text-muted">
+                    <span className="font-medium text-text">Stack:</span>{" "}
+                    {job.stack.join(", ")}
+                  </p>
+                )}
               </motion.div>
             ))}
           </div>

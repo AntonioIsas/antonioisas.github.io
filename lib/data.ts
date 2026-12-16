@@ -16,35 +16,59 @@ export const profile = {
   linkedin: "https://linkedin.com/in/antonio-isas",
 };
 
-export const experience = [
+type Job = {
+  company: string;
+  role: string;
+  period: string;
+  note?: string;
+  bullets: string[];
+  stack?: string[];
+};
+
+export const experience: Job[] = [
   {
-    company: "PEOPLE THRUST",
+    company: "US health-data exchange company",
+    role: "Python Developer, Backend",
+    period: "Jan 2024 — Present",
+    note: "Remote contract. Alongside my People Thrust role until Nov 2025; full-time since.",
+    bullets: [
+      "Primary backend engineer for a Kafka pipeline of about 20 microservices that ingests clinical documents (mainly C-CDA/CCD) and links them to patient records. It has processed 4.4M+ documents since Sep 2025, with peak periods of 20,000–100,000 a day.",
+      "Designed and built a buffer service that writes HL7 messages received over MLLP to a Kafka topic, so they could be replayed to an unreliable downstream service instead of being lost (about 1.5M messages over 20 months).",
+      "Build and maintain the Docker images and AWS EKS deployments; diagnose production incidents with Kubernetes logs and CloudWatch, and ship the fixes.",
+      "Shape the pipeline's architecture in design reviews with the CTO, and review all backend pull requests.",
+    ],
+    stack: ["Python", "Kafka", "Kubernetes (EKS)", "AWS", "PostgreSQL", "Docker", "HL7/MLLP", "C-CDA", "FHIR"],
+  },
+  {
+    company: "People Thrust (software outsourcing)",
     role: "Python Developer",
     period: "Aug 2019 — Nov 2025",
-    description:
-      "Managed full-stack development and support for USA-based clients. Architected high-performance Python microservices utilizing Kafka queues for real-time processing, and engineered scalable containerized solutions using Docker and Kubernetes (kubectl) across AWS and GCP. Built automated GCP ETL pipelines and modernized aging legacy codebases combining TurboGears and Django.",
+    note: "Contract backend engineer for US clients.",
+    bullets: [
+      "Large US education company (Jul 2023 – Nov 2025): maintained a legacy TurboGears/Django API and built new endpoints that connect it to newer internal systems.",
+      "Data pipeline project (2023): built an ETL pipeline on GCP and BigQuery that ingests CVs and extracts structured candidate data for analysis.",
+      "US health-data exchange company (2019 – 2023): built services and Docker images for the Kafka microservices pipeline and handled production support. The company later rehired me directly.",
+    ],
+    stack: ["Python", "Kafka", "Docker", "Kubernetes", "GCP", "BigQuery", "TurboGears", "Django"],
   },
   {
-    company: "PSL GROUP",
+    company: "PSL Group",
     role: "Python Developer",
     period: "Mar 2018 — Aug 2019",
-    description:
-      "Developed robust Python web scraping and automated data harvesting systems using Requests, Selenium, and BeautifulSoup. Implemented sophisticated anti-bot avoidance techniques (proxy rotation, header spoofing) to securely scrape gated sources. Engineered data transformation pipelines using Pandas and deployed serverless architectures via AWS Lambda.",
+    bullets: [
+      "Built data-collection and transformation pipelines with Requests, Selenium, BeautifulSoup and Pandas, deployed as AWS Lambda functions.",
+      "Kept the pipelines reliable as source sites changed.",
+    ],
   },
   {
-    company: "PSL GROUP",
+    company: "PSL Group",
     role: "Survey Programmer",
     period: "Dec 2014 — Mar 2018",
-    description:
-      "Spearheaded the deployment and management of offshore survey projects with 100% platform uptime using Confirmit. Custom-programmed frontend survey experiences with jQuery and JavaScript, reverse-engineered legacy survey logic to eliminate runtime errors, and built automated internal tools to improve team operational efficiency.",
+    bullets: [
+      "Primary technical contact for clients on live projects; promoted to the Python developer role.",
+      "Customized survey interfaces and logic with JavaScript, jQuery and CSS.",
+    ],
   },
-  {
-    company: "Tata Consultancy Services",
-    role: "NOC Technician",
-    period: "Sep 2014 — Dec 2014",
-    description:
-      "Managed enterprise network operations for a major US retailer with 8,000+ locations across the US and Puerto Rico. Diagnosed and resolved Level 1/2 networking incidents, configured routers and switches via SSH/Telnet, monitored infrastructure using EMC Smarts, and coordinated circuit restorations and hardware replacements through the Remedy ticketing platform."
-  }
 ];
 
 export const projects = [
