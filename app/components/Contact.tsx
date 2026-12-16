@@ -21,11 +21,10 @@ export default function Contact() {
           <h2 className="mb-4 text-sm font-medium tracking-widest text-accent uppercase">
             Contact
           </h2>
-          <p className="mb-2 text-lg text-text-muted">
+          <p className="mb-8 text-lg text-text-muted">
             Feel free to reach out. I&apos;m always open to new opportunities and
             interesting conversations.
           </p>
-          <p className="mb-8 text-sm text-text-muted">{profile.location}</p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6">
             <a
