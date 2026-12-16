@@ -1,7 +1,12 @@
 export const profile = {
   name: "Antonio Isás Meza",
-  role: "Full Stack Developer",
-  tagline: "Building clean, performant software that makes a difference.",
+  shortName: "Antonio Isás",
+  role: "Backend Engineer",
+  tagline:
+    "I build and run event-driven Python services: Kafka pipelines on Kubernetes and AWS, mostly for US health-data and education companies.",
+  metaDescription:
+    "Python backend engineer building event-driven data pipelines with Kafka, Kubernetes and AWS. Based in Querétaro, Mexico; open to remote roles.",
+  siteUrl: "https://antonioim.com",
   about:
     "I'm a full stack developer passionate about finding solutions to complex problems. I focus on backend development, building robust microservices, containerized cloud deployments across AWS and GCP, and engineering large-scale data pipelines. Recently expanded my expertise into Applied AI, Deep Learning, and Generative AI applications to build smarter backend solutions.",
   email: "antonioisas87@gmail.com",
