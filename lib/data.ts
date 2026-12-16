@@ -101,7 +101,7 @@ export const projects = [
 
 export const skills = {
   Backend: ["Python (asyncio)", "Flask", "Django", "REST APIs", "Pytest"],
-  "Data & Messaging": ["Kafka", "PostgreSQL", "Pandas", "ETL pipelines", "BigQuery"],
+  "Data & Messaging": ["Kafka", "PostgreSQL", "Pandas", "ETL pipelines"],
   "Cloud & Ops": ["AWS (EKS, EC2, S3, ECR, Lambda, CloudWatch)", "GCP", "Docker", "Kubernetes"],
   "Healthcare Data": ["HL7 (MLLP)", "FHIR", "C-CDA/CCD", "HIPAA"],
   "AI/ML": ["TensorFlow/Keras", "Machine learning fundamentals", "Deep learning fundamentals"],
