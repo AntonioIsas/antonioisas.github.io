@@ -113,6 +113,7 @@ export const skills = {
   "Cloud & Ops": ["AWS (EKS, EC2, S3, ECR, Lambda, CloudWatch)", "GCP", "Docker", "Kubernetes"],
   "Healthcare Data": ["HL7 (MLLP)", "FHIR", "C-CDA/CCD", "HIPAA"],
   "AI/ML": ["TensorFlow/Keras", "Machine learning fundamentals", "Deep learning fundamentals"],
+  "Frontend (working knowledge)": ["JavaScript", "HTML/CSS", "React/Next.js"],
   Languages: ["Spanish (native)", "English (professional)"],
 };
 
